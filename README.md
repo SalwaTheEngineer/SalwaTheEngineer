@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Salwa Shuman 👋
+# Hi, I'm Salwa Shuman 
 
-**CS Graduate Student · Frontend Developer · Creative Technologist**
+**Software Engineer · AI Product Engineer · UI/UX Design**
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-salwashuman.com-black?style=for-the-badge)](https://salwashuman.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Salwa_Shuman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salwa-shuman/)
@@ -12,13 +12,13 @@
 ---
 
 ## About Me
-
-I'm a Master's student in Computer Science at Northeastern University with a passion for building things at the intersection of AI, immersive tech, and creative design.
+I make really cool ideas come to life.
 
 ---
 
 ## What I'm Up To
 
+- Building Helm - a Dream Interpreter app. Add yourself to testflight ---> 
 - 🎓 Finishing my M.S. in Computer Science at Northeastern University
 - 💻 Frontend Developer at [The Deen Foundation](https://app.thedeenfoundation.com)
 
@@ -27,14 +27,14 @@ I'm a Master's student in Computer Science at Northeastern University with a pas
 ## Projects
 
 ### 🧩 [Nine by Nine — Sudoku AI](https://9by9.org)
-Modeled Sudoku as a Constraint Satisfaction Problem (CSP) with step-by-step visualization, comparing backtracking, MRV, forward checking, and local search strategies.
+The classic game of Sudoku as a Constraint Satisfaction Problem (CSP) with step by step visualization, comparing backtracking, MRV, forward checking, and local search strategies.
 
 `JavaScript` `Python` `CSS` `AI` `CSP`
 
 ---
 
 ### 🕌 Umrah VR Simulation 
-An immersive virtual reality recreation of the Umrah pilgrimage, built for exploration and learning through real-time 3D.
+An immersive VR simulation of the Umrah pilgrimage, built for exploration and learning through real time 3D. Soon to be on Apple Vision Pro. 
 
 `Unity` `C#` `Maya` `VR`
 
@@ -46,7 +46,7 @@ An immersive virtual reality recreation of the Umrah pilgrimage, built for explo
 Languages     Python · JavaScript · C# · HTML · CSS · Java
 AI / ML       CSP · Backtracking · MRV · Heuristics · Local Search
 Creative      Unity · Blender · Maya · VR Development · 3D Animation
-Tools         Git · VS Code · Linux
+Tools         Git · Claude · Linux
 ```
 ---
 
